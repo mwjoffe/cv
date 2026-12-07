@@ -141,5 +141,40 @@
         "url": "https://x.com/mwjoffe/status/2123498654770331694"
       }
     ]
+  },
+  {
+    "slug": "civil-war-ciphers",
+    "title": "Civil War Cipher Decryption",
+    "year": "2026",
+    "medium": "Applied AI & historical cryptanalysis",
+    "featured_in": "",
+    "dek": "Using Gemini 4 Neon in Google Antigravity to visually transcribe, mathematically solve, and verify 34 previously undecoded American Civil War cipher pages from the National Archives and Huntington Library.",
+    "body": [
+      "Built as a proof-of-concept exploration into how multimodal, long-horizon models like Gemini 4 Neon can assist historical research. Across the U.S. National Archives (Record Groups 107 and 109) and the Huntington Library’s Thomas T. Eckert Papers, an agent in Google Antigravity analyzed 37 cipher pages—including 34 target pages containing 37 distinct Union and Confederate dispatches with no known published modern decryption.",
+      "Rather than relying on error-prone OCR or asking the model to guess plaintexts, the agent zoomed directly into high-resolution microfilm scans to transcribe 1860s cursive and wrote custom Python solvers to test every step mathematically. On the Confederate side, it decoded 14 early-1865 telegrams omitted from the Official Records and recovered a previously undocumented 15-letter Vigenère keyword (“THE NAVY OUR PRIDE”). On the Union side, it reconstructed lost codebooks—including grid routes and nearly 700 code words—to unlock dispatches ranging from Thomas Eckert’s January 1862 note to his wife asking for his boots to a General Grant arrest order sent the night of Lincoln’s White House funeral.",
+      "Every proposed decryption was verified against 400 randomly generated keys or routes via Monte Carlo permutation testing (with Lost Cipher #7 ranking #1 of 401 at +8.05σ above noise) and cross-checked against the Official Records and archival indexes. The transcription workflow and solvers were also packaged into a browser workbench prototype so historians can inspect scans, run route or Vigenère math, and export verification scores."
+    ],
+    "cover": {
+      "src": "media/explorations/civil-war-ciphers/eckert-route-cipher.gif",
+      "alt": "Animated reconstruction of Thomas T. Eckert's January 30, 1862 Union route cipher note to his wife"
+    },
+    "media": [
+      {
+        "src": "media/explorations/civil-war-ciphers/confederate-vigenere.gif",
+        "alt": "Letter-by-letter decoding of a Confederate Vigenère cipher using the keyword COME RETRIBUTION",
+        "caption": "How a Confederate Vigenère cipher unlocks letter by letter. Aligning the repeating 15-letter keyword “COME RETRIBUTION” over a March 8, 1865 telegram omitted from the Official Records shifts each encrypted letter backward through the alphabet to reveal “ENEMY AT LEAST TWENTY THOUSAND”. Source: U.S. National Archives RG 109."
+      },
+      {
+        "src": "media/explorations/civil-war-ciphers/ocr-vs-visual.gif",
+        "alt": "Comparison of four National Archives automated OCR misreads against direct visual transcription on Eckert's 1862 scan",
+        "caption": "Four small handwriting misreads from the National Archives’ automated OCR on Eckert’s 1862 scan (“Fandenia”, “Barways”, “has”, “golly”) vs. direct visual transcription (“Fredonia”, “Barneys”, “War”, “Jolly”). Fixing those four words restores the grid indicator, decoy boundary, and recipient code word."
+      },
+      {
+        "src": "media/explorations/civil-war-ciphers/monte-carlo-verification.gif",
+        "alt": "Monte Carlo permutation test chart showing Lost Cipher #7 scoring +8.05 standard deviations above 400 random routes",
+        "caption": "Ruling out coincidence on Lost Cipher #7. Across 400 randomly generated 6-column routes, scores cluster as gibberish around 121.0 (± 21.6). The recovered route (1U, 6D, 2U, 3D, 5U, 4D) lands at 294.8 (+8.05σ, Rank #1 of 401) across all six Cipher #7 dispatches."
+      }
+    ],
+    "links": []
   }
 ]
