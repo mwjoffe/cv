@@ -176,5 +176,32 @@
       }
     ],
     "links": []
+  },
+  {
+    "slug": "sound-from-pixels",
+    "title": "Sound from Pixels",
+    "year": "2026",
+    "medium": "Computational video & signal processing",
+    "featured_in": "",
+    "dek": "Using Gemini Helium to recover audio—notes, tempo, and frame vibrations—from a silent 400 fps video using only pixel brightness changes, inspired by MIT’s Eulerian Video Magnification and Visual Microphone papers.",
+    "body": [
+      "Inspired by MIT’s Eulerian Video Magnification (2012) and Visual Microphone (2014) papers, this exploration gave Gemini Helium a silent 400 fps speaker clip from Wikimedia Commons with zero audio tracks and asked it to pull the hidden sound out of the pixels.",
+      "Helium inspected the file, verified there was no audio stream, and wrote the signal-processing pipeline on its own—decomposing frames into spatial layers, isolating the 45–75 Hz band, and converting sub-pixel brightness fluctuations into an audio waveform. From a clip labeled only as bass-heavy techno, it recovered the underlying A#1–C2 bass contour (58.3–65.4 Hz) and ~137 BPM beat off the speaker cone (+21.4 dB above the quiet background cloth), and even detected the metal basket and a loose wire buzzing at 3.5–3.6× the noise floor."
+    ],
+    "cover": {
+      "src": "media/explorations/sound-from-pixels/cover.jpg",
+      "alt": "Close-up of a silent speaker cone with the caption 'This video has no sound.'"
+    },
+    "video": {
+      "src": "media/explorations/sound-from-pixels/demo.mp4",
+      "poster": "media/explorations/sound-from-pixels/cover.jpg"
+    },
+    "media": [],
+    "links": [
+      {
+        "label": "View post on X",
+        "url": "https://x.com/mwjoffe/status/2133989900794187933"
+      }
+    ]
   }
 ]
