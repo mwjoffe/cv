@@ -203,5 +203,33 @@
         "url": "https://x.com/mwjoffe/status/2133989900794187933"
       }
     ]
+  },
+  {
+    "slug": "toronto-missing-links",
+    "title": "Toronto’s Missing Pedestrian Links",
+    "year": "2026",
+    "medium": "Multi-agent urban spatial analysis",
+    "featured_in": "",
+    "dek": "A group of Gemini Helium agents orchestrated by Neon stitched over a dozen Toronto open datasets and cross-checked OpenStreetMap to find 96 places where a short pedestrian link could eliminate a long everyday detour.",
+    "body": [
+      "Grounded in two 2018 urban-planning papers on walkability detour factors and pedestrian crossing barriers, a group of Gemini Helium agents orchestrated by Neon built a citywide pedestrian graph from more than a dozen City of Toronto open datasets—stitching together 64,714 walkable intersections, 96,847 paths and sidewalks, 552,562 building footprints, and every TTC stop, school, and park.",
+      "To avoid ghost gaps omitted from official municipal maps, the agents cross-checked 150 initial candidates against OpenStreetMap, cutting 54 false alarms (such as an existing tunnel at Monarch Park) and excluding dead-end alleys backing onto private yards.",
+      "Ninety-six verified gaps survived across Toronto’s 158 neighbourhoods, collectively reaching more than 381,000 residents—including 30 quick wins under 50 metres with no rail or water to cross. The worst detour sits beside Highway 401 (30 metres straight across, 3.8 kilometres around), while a single 25-metre link between Emerson Ave and Primrose Ave would pull 7 more TTC stops and 5 parks inside a 10-minute walk."
+    ],
+    "cover": {
+      "src": "media/explorations/toronto-missing-links/cover.jpg",
+      "alt": "Aerial map of Emerson Ave and Primrose Ave in Toronto showing two points 25 metres apart across the rail tracks"
+    },
+    "video": {
+      "src": "media/explorations/toronto-missing-links/demo.mp4",
+      "poster": "media/explorations/toronto-missing-links/cover.jpg"
+    },
+    "media": [],
+    "links": [
+      {
+        "label": "View post on X",
+        "url": "https://x.com/mwjoffe/status/2134348302170616318"
+      }
+    ]
   }
 ]
