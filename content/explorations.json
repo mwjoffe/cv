@@ -1,5 +1,122 @@
 [
   {
+    "slug": "toronto-missing-links",
+    "title": "Toronto’s Missing Pedestrian Links",
+    "year": "2026",
+    "medium": "Multi-agent urban spatial analysis",
+    "featured_in": "",
+    "dek": "A group of Gemini Helium agents orchestrated by Neon stitched over a dozen Toronto open datasets and cross-checked OpenStreetMap to find 96 places where a short pedestrian link could eliminate a long everyday detour.",
+    "body": [
+      "Grounded in two 2018 urban-planning papers on walkability detour factors and pedestrian crossing barriers, a group of Gemini Helium agents orchestrated by Neon built a citywide pedestrian graph from more than a dozen City of Toronto open datasets—stitching together 64,714 walkable intersections, 96,847 paths and sidewalks, 552,562 building footprints, and every TTC stop, school, and park.",
+      "To avoid ghost gaps omitted from official municipal maps, the agents cross-checked 150 initial candidates against OpenStreetMap, cutting 54 false alarms (such as an existing tunnel at Monarch Park) and excluding dead-end alleys backing onto private yards.",
+      "Ninety-six verified gaps survived across Toronto’s 158 neighbourhoods, collectively reaching more than 381,000 residents—including 30 quick wins under 50 metres with no rail or water to cross. The worst detour sits beside Highway 401 (30 metres straight across, 3.8 kilometres around), while a single 25-metre link between Emerson Ave and Primrose Ave would pull 7 more TTC stops and 5 parks inside a 10-minute walk."
+    ],
+    "cover": {
+      "src": "media/explorations/toronto-missing-links/cover.jpg",
+      "alt": "Aerial map of Emerson Ave and Primrose Ave in Toronto showing two points 25 metres apart across the rail tracks"
+    },
+    "video": {
+      "src": "media/explorations/toronto-missing-links/demo.mp4",
+      "poster": "media/explorations/toronto-missing-links/cover.jpg"
+    },
+    "media": [],
+    "links": [
+      {
+        "label": "View post on X",
+        "url": "https://x.com/mwjoffe/status/2134348302170616318"
+      }
+    ]
+  },
+  {
+    "slug": "sound-from-pixels",
+    "title": "Sound from Pixels",
+    "year": "2026",
+    "medium": "Computational video & signal processing",
+    "featured_in": "",
+    "dek": "Using Gemini Helium to recover audio—notes, tempo, and frame vibrations—from a silent 400 fps video using only pixel brightness changes, inspired by MIT’s Eulerian Video Magnification and Visual Microphone papers.",
+    "body": [
+      "Inspired by MIT’s Eulerian Video Magnification (2012) and Visual Microphone (2014) papers, this exploration gave Gemini Helium a silent 400 fps speaker clip from Wikimedia Commons with zero audio tracks and asked it to pull the hidden sound out of the pixels.",
+      "Helium inspected the file, verified there was no audio stream, and wrote the signal-processing pipeline on its own—decomposing frames into spatial layers, isolating the 45–75 Hz band, and converting sub-pixel brightness fluctuations into an audio waveform. From a clip labeled only as bass-heavy techno, it recovered the underlying A#1–C2 bass contour (58.3–65.4 Hz) and ~137 BPM beat off the speaker cone (+21.4 dB above the quiet background cloth), and even detected the metal basket and a loose wire buzzing at 3.5–3.6× the noise floor."
+    ],
+    "cover": {
+      "src": "media/explorations/sound-from-pixels/cover.jpg",
+      "alt": "Close-up of a silent speaker cone with the caption 'This video has no sound.'"
+    },
+    "video": {
+      "src": "media/explorations/sound-from-pixels/demo.mp4",
+      "poster": "media/explorations/sound-from-pixels/cover.jpg"
+    },
+    "media": [],
+    "links": [
+      {
+        "label": "View post on X",
+        "url": "https://x.com/mwjoffe/status/2133989900794187933"
+      }
+    ]
+  },
+  {
+    "slug": "civil-war-ciphers",
+    "title": "Civil War Cipher Decryption",
+    "year": "2026",
+    "medium": "Applied AI & historical cryptanalysis",
+    "featured_in": "",
+    "dek": "Using Gemini 4 Neon in Google Antigravity to visually transcribe, mathematically solve, and verify 34 previously undecoded American Civil War cipher pages from the National Archives and Huntington Library.",
+    "body": [
+      "Built as a proof-of-concept exploration into how multimodal, long-horizon models like Gemini 4 Neon can assist historical research. Across the U.S. National Archives (Record Groups 107 and 109) and the Huntington Library’s Thomas T. Eckert Papers, an agent in Google Antigravity analyzed 37 cipher pages—including 34 target pages containing 37 distinct Union and Confederate dispatches with no known published modern decryption.",
+      "Rather than relying on error-prone OCR or asking the model to guess plaintexts, the agent zoomed directly into high-resolution microfilm scans to transcribe 1860s cursive and wrote custom Python solvers to test every step mathematically. On the Confederate side, it decoded 14 early-1865 telegrams omitted from the Official Records and recovered a previously undocumented 15-letter Vigenère keyword (“THE NAVY OUR PRIDE”). On the Union side, it reconstructed lost codebooks—including grid routes and nearly 700 code words—to unlock dispatches ranging from Thomas Eckert’s January 1862 note to his wife asking for his boots to a General Grant arrest order sent the night of Lincoln’s White House funeral.",
+      "Every proposed decryption was verified against 400 randomly generated keys or routes via Monte Carlo permutation testing (with Lost Cipher #7 ranking #1 of 401 at +8.05σ above noise) and cross-checked against the Official Records and archival indexes. The transcription workflow and solvers were also packaged into a browser workbench prototype so historians can inspect scans, run route or Vigenère math, and export verification scores."
+    ],
+    "cover": {
+      "src": "media/explorations/civil-war-ciphers/eckert-route-cipher.gif",
+      "alt": "Animated reconstruction of Thomas T. Eckert's January 30, 1862 Union route cipher note to his wife"
+    },
+    "media": [
+      {
+        "src": "media/explorations/civil-war-ciphers/confederate-vigenere.gif",
+        "alt": "Letter-by-letter decoding of a Confederate Vigenère cipher using the keyword COME RETRIBUTION",
+        "caption": "How a Confederate Vigenère cipher unlocks letter by letter. Aligning the repeating 15-letter keyword “COME RETRIBUTION” over a March 8, 1865 telegram omitted from the Official Records shifts each encrypted letter backward through the alphabet to reveal “ENEMY AT LEAST TWENTY THOUSAND”. Source: U.S. National Archives RG 109."
+      },
+      {
+        "src": "media/explorations/civil-war-ciphers/ocr-vs-visual.gif",
+        "alt": "Comparison of four National Archives automated OCR misreads against direct visual transcription on Eckert's 1862 scan",
+        "caption": "Four small handwriting misreads from the National Archives’ automated OCR on Eckert’s 1862 scan (“Fandenia”, “Barways”, “has”, “golly”) vs. direct visual transcription (“Fredonia”, “Barneys”, “War”, “Jolly”). Fixing those four words restores the grid indicator, decoy boundary, and recipient code word."
+      },
+      {
+        "src": "media/explorations/civil-war-ciphers/monte-carlo-verification.gif",
+        "alt": "Monte Carlo permutation test chart showing Lost Cipher #7 scoring +8.05 standard deviations above 400 random routes",
+        "caption": "Ruling out coincidence on Lost Cipher #7. Across 400 randomly generated 6-column routes, scores cluster as gibberish around 121.0 (± 21.6). The recovered route (1U, 6D, 2U, 3D, 5U, 4D) lands at 294.8 (+8.05σ, Rank #1 of 401) across all six Cipher #7 dispatches."
+      }
+    ],
+    "links": []
+  },
+  {
+    "slug": "seam-carving",
+    "title": "Live Seam Carving",
+    "year": "2026",
+    "medium": "Interactive image algorithm",
+    "featured_in": "",
+    "dek": "A live content-aware image resizing tool built from scratch in one shot with Gemini 4 Neon—image, algorithm, and UI together.",
+    "body": [
+      "Built in a single shot with Gemini 4 Neon to explore content-aware image retargeting directly in the browser. Rather than squishing a photograph uniformly, the algorithm computes an energy map across pixels, traces the lowest-energy seam paths through open space, and removes them so subjects slide closer together intact.",
+      "The interface exposes forward-energy versus gradient-only modes, live seam visualization, side-by-side comparison against standard scaling, protect/remove brushes, and real-time seam cost measurements."
+    ],
+    "cover": {
+      "src": "media/explorations/seam-carving/cover.jpg",
+      "alt": "Live Seam Carving interface highlighting a low-energy vertical seam path between a lighthouse and a sailboat"
+    },
+    "video": {
+      "src": "media/explorations/seam-carving/demo.mp4",
+      "poster": "media/explorations/seam-carving/cover.jpg"
+    },
+    "media": [],
+    "links": [
+      {
+        "label": "View post on X",
+        "url": "https://x.com/mwjoffe/status/2123498654770331694"
+      }
+    ]
+  },
+  {
     "slug": "sheets-cv-lab",
     "title": "Sheets CV Lab",
     "year": "2026",
@@ -27,6 +144,33 @@
       {
         "label": "Watch on YouTube",
         "url": "https://www.youtube.com/watch?v=vPsBbuz9IbE"
+      }
+    ]
+  },
+  {
+    "slug": "mangrove-simulator",
+    "title": "Mangrove Forest Simulator",
+    "year": "2026",
+    "medium": "3D hydrodynamic simulation",
+    "featured_in": "",
+    "dek": "An interactive intertidal mangrove transect built with Gemini 4 Carbon by running a swarm of agents in a loop across 45 papers on hydrodynamics and mangrove ecosystems.",
+    "body": [
+      "Built to put Gemini 4 Carbon through its paces on sustained, research-grounded engineering: a swarm of agents working in an iterative loop synthesized 45 scientific papers on coastal hydrodynamics and mangrove forests into a real-time browser simulation.",
+      "The simulator couples 2D porous shallow-water equations with Case-2 water optics and interactive field controls—adjusting tidal stage, offshore wave forcing, freshwater seepage, trade winds, salinity gradients, and camera stations from aerial transects to underwater prop roots."
+    ],
+    "cover": {
+      "src": "media/explorations/mangrove-simulator/cover.jpg",
+      "alt": "Intertidal Mangrove Transect simulation showing coastal waves, mangrove prop roots, water caustics, and hydrodynamic field controls"
+    },
+    "video": {
+      "src": "media/explorations/mangrove-simulator/demo.mp4",
+      "poster": "media/explorations/mangrove-simulator/cover.jpg"
+    },
+    "media": [],
+    "links": [
+      {
+        "label": "View post on X",
+        "url": "https://x.com/mwjoffe/status/2120634147878408304"
       }
     ]
   },
@@ -85,150 +229,6 @@
       {
         "label": "Featured by @googledevs on X",
         "url": "https://x.com/googledevs/status/2107178170218655865"
-      }
-    ]
-  },
-  {
-    "slug": "mangrove-simulator",
-    "title": "Mangrove Forest Simulator",
-    "year": "2026",
-    "medium": "3D hydrodynamic simulation",
-    "featured_in": "",
-    "dek": "An interactive intertidal mangrove transect built with Gemini 4 Carbon by running a swarm of agents in a loop across 45 papers on hydrodynamics and mangrove ecosystems.",
-    "body": [
-      "Built to put Gemini 4 Carbon through its paces on sustained, research-grounded engineering: a swarm of agents working in an iterative loop synthesized 45 scientific papers on coastal hydrodynamics and mangrove forests into a real-time browser simulation.",
-      "The simulator couples 2D porous shallow-water equations with Case-2 water optics and interactive field controls—adjusting tidal stage, offshore wave forcing, freshwater seepage, trade winds, salinity gradients, and camera stations from aerial transects to underwater prop roots."
-    ],
-    "cover": {
-      "src": "media/explorations/mangrove-simulator/cover.jpg",
-      "alt": "Intertidal Mangrove Transect simulation showing coastal waves, mangrove prop roots, water caustics, and hydrodynamic field controls"
-    },
-    "video": {
-      "src": "media/explorations/mangrove-simulator/demo.mp4",
-      "poster": "media/explorations/mangrove-simulator/cover.jpg"
-    },
-    "media": [],
-    "links": [
-      {
-        "label": "View post on X",
-        "url": "https://x.com/mwjoffe/status/2120634147878408304"
-      }
-    ]
-  },
-  {
-    "slug": "seam-carving",
-    "title": "Live Seam Carving",
-    "year": "2026",
-    "medium": "Interactive image algorithm",
-    "featured_in": "",
-    "dek": "A live content-aware image resizing tool built from scratch in one shot with Gemini 4 Neon—image, algorithm, and UI together.",
-    "body": [
-      "Built in a single shot with Gemini 4 Neon to explore content-aware image retargeting directly in the browser. Rather than squishing a photograph uniformly, the algorithm computes an energy map across pixels, traces the lowest-energy seam paths through open space, and removes them so subjects slide closer together intact.",
-      "The interface exposes forward-energy versus gradient-only modes, live seam visualization, side-by-side comparison against standard scaling, protect/remove brushes, and real-time seam cost measurements."
-    ],
-    "cover": {
-      "src": "media/explorations/seam-carving/cover.jpg",
-      "alt": "Live Seam Carving interface highlighting a low-energy vertical seam path between a lighthouse and a sailboat"
-    },
-    "video": {
-      "src": "media/explorations/seam-carving/demo.mp4",
-      "poster": "media/explorations/seam-carving/cover.jpg"
-    },
-    "media": [],
-    "links": [
-      {
-        "label": "View post on X",
-        "url": "https://x.com/mwjoffe/status/2123498654770331694"
-      }
-    ]
-  },
-  {
-    "slug": "civil-war-ciphers",
-    "title": "Civil War Cipher Decryption",
-    "year": "2026",
-    "medium": "Applied AI & historical cryptanalysis",
-    "featured_in": "",
-    "dek": "Using Gemini 4 Neon in Google Antigravity to visually transcribe, mathematically solve, and verify 34 previously undecoded American Civil War cipher pages from the National Archives and Huntington Library.",
-    "body": [
-      "Built as a proof-of-concept exploration into how multimodal, long-horizon models like Gemini 4 Neon can assist historical research. Across the U.S. National Archives (Record Groups 107 and 109) and the Huntington Library’s Thomas T. Eckert Papers, an agent in Google Antigravity analyzed 37 cipher pages—including 34 target pages containing 37 distinct Union and Confederate dispatches with no known published modern decryption.",
-      "Rather than relying on error-prone OCR or asking the model to guess plaintexts, the agent zoomed directly into high-resolution microfilm scans to transcribe 1860s cursive and wrote custom Python solvers to test every step mathematically. On the Confederate side, it decoded 14 early-1865 telegrams omitted from the Official Records and recovered a previously undocumented 15-letter Vigenère keyword (“THE NAVY OUR PRIDE”). On the Union side, it reconstructed lost codebooks—including grid routes and nearly 700 code words—to unlock dispatches ranging from Thomas Eckert’s January 1862 note to his wife asking for his boots to a General Grant arrest order sent the night of Lincoln’s White House funeral.",
-      "Every proposed decryption was verified against 400 randomly generated keys or routes via Monte Carlo permutation testing (with Lost Cipher #7 ranking #1 of 401 at +8.05σ above noise) and cross-checked against the Official Records and archival indexes. The transcription workflow and solvers were also packaged into a browser workbench prototype so historians can inspect scans, run route or Vigenère math, and export verification scores."
-    ],
-    "cover": {
-      "src": "media/explorations/civil-war-ciphers/eckert-route-cipher.gif",
-      "alt": "Animated reconstruction of Thomas T. Eckert's January 30, 1862 Union route cipher note to his wife"
-    },
-    "media": [
-      {
-        "src": "media/explorations/civil-war-ciphers/confederate-vigenere.gif",
-        "alt": "Letter-by-letter decoding of a Confederate Vigenère cipher using the keyword COME RETRIBUTION",
-        "caption": "How a Confederate Vigenère cipher unlocks letter by letter. Aligning the repeating 15-letter keyword “COME RETRIBUTION” over a March 8, 1865 telegram omitted from the Official Records shifts each encrypted letter backward through the alphabet to reveal “ENEMY AT LEAST TWENTY THOUSAND”. Source: U.S. National Archives RG 109."
-      },
-      {
-        "src": "media/explorations/civil-war-ciphers/ocr-vs-visual.gif",
-        "alt": "Comparison of four National Archives automated OCR misreads against direct visual transcription on Eckert's 1862 scan",
-        "caption": "Four small handwriting misreads from the National Archives’ automated OCR on Eckert’s 1862 scan (“Fandenia”, “Barways”, “has”, “golly”) vs. direct visual transcription (“Fredonia”, “Barneys”, “War”, “Jolly”). Fixing those four words restores the grid indicator, decoy boundary, and recipient code word."
-      },
-      {
-        "src": "media/explorations/civil-war-ciphers/monte-carlo-verification.gif",
-        "alt": "Monte Carlo permutation test chart showing Lost Cipher #7 scoring +8.05 standard deviations above 400 random routes",
-        "caption": "Ruling out coincidence on Lost Cipher #7. Across 400 randomly generated 6-column routes, scores cluster as gibberish around 121.0 (± 21.6). The recovered route (1U, 6D, 2U, 3D, 5U, 4D) lands at 294.8 (+8.05σ, Rank #1 of 401) across all six Cipher #7 dispatches."
-      }
-    ],
-    "links": []
-  },
-  {
-    "slug": "sound-from-pixels",
-    "title": "Sound from Pixels",
-    "year": "2026",
-    "medium": "Computational video & signal processing",
-    "featured_in": "",
-    "dek": "Using Gemini Helium to recover audio—notes, tempo, and frame vibrations—from a silent 400 fps video using only pixel brightness changes, inspired by MIT’s Eulerian Video Magnification and Visual Microphone papers.",
-    "body": [
-      "Inspired by MIT’s Eulerian Video Magnification (2012) and Visual Microphone (2014) papers, this exploration gave Gemini Helium a silent 400 fps speaker clip from Wikimedia Commons with zero audio tracks and asked it to pull the hidden sound out of the pixels.",
-      "Helium inspected the file, verified there was no audio stream, and wrote the signal-processing pipeline on its own—decomposing frames into spatial layers, isolating the 45–75 Hz band, and converting sub-pixel brightness fluctuations into an audio waveform. From a clip labeled only as bass-heavy techno, it recovered the underlying A#1–C2 bass contour (58.3–65.4 Hz) and ~137 BPM beat off the speaker cone (+21.4 dB above the quiet background cloth), and even detected the metal basket and a loose wire buzzing at 3.5–3.6× the noise floor."
-    ],
-    "cover": {
-      "src": "media/explorations/sound-from-pixels/cover.jpg",
-      "alt": "Close-up of a silent speaker cone with the caption 'This video has no sound.'"
-    },
-    "video": {
-      "src": "media/explorations/sound-from-pixels/demo.mp4",
-      "poster": "media/explorations/sound-from-pixels/cover.jpg"
-    },
-    "media": [],
-    "links": [
-      {
-        "label": "View post on X",
-        "url": "https://x.com/mwjoffe/status/2133989900794187933"
-      }
-    ]
-  },
-  {
-    "slug": "toronto-missing-links",
-    "title": "Toronto’s Missing Pedestrian Links",
-    "year": "2026",
-    "medium": "Multi-agent urban spatial analysis",
-    "featured_in": "",
-    "dek": "A group of Gemini Helium agents orchestrated by Neon stitched over a dozen Toronto open datasets and cross-checked OpenStreetMap to find 96 places where a short pedestrian link could eliminate a long everyday detour.",
-    "body": [
-      "Grounded in two 2018 urban-planning papers on walkability detour factors and pedestrian crossing barriers, a group of Gemini Helium agents orchestrated by Neon built a citywide pedestrian graph from more than a dozen City of Toronto open datasets—stitching together 64,714 walkable intersections, 96,847 paths and sidewalks, 552,562 building footprints, and every TTC stop, school, and park.",
-      "To avoid ghost gaps omitted from official municipal maps, the agents cross-checked 150 initial candidates against OpenStreetMap, cutting 54 false alarms (such as an existing tunnel at Monarch Park) and excluding dead-end alleys backing onto private yards.",
-      "Ninety-six verified gaps survived across Toronto’s 158 neighbourhoods, collectively reaching more than 381,000 residents—including 30 quick wins under 50 metres with no rail or water to cross. The worst detour sits beside Highway 401 (30 metres straight across, 3.8 kilometres around), while a single 25-metre link between Emerson Ave and Primrose Ave would pull 7 more TTC stops and 5 parks inside a 10-minute walk."
-    ],
-    "cover": {
-      "src": "media/explorations/toronto-missing-links/cover.jpg",
-      "alt": "Aerial map of Emerson Ave and Primrose Ave in Toronto showing two points 25 metres apart across the rail tracks"
-    },
-    "video": {
-      "src": "media/explorations/toronto-missing-links/demo.mp4",
-      "poster": "media/explorations/toronto-missing-links/cover.jpg"
-    },
-    "media": [],
-    "links": [
-      {
-        "label": "View post on X",
-        "url": "https://x.com/mwjoffe/status/2134348302170616318"
       }
     ]
   }
