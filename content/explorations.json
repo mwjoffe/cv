@@ -1,15 +1,62 @@
 [
   {
     "slug": "toronto-missing-links",
-    "title": "Toronto’s Missing Pedestrian Links",
+    "title": "Toronto Open Data Explorations",
     "year": "2026",
-    "medium": "Multi-agent urban spatial analysis",
+    "medium": "Multi-agent urban & civic data tools",
     "featured_in": "",
-    "dek": "A group of Gemini Helium agents orchestrated by Neon stitched over a dozen Toronto open datasets and cross-checked OpenStreetMap to find 96 places where a short pedestrian link could eliminate a long everyday detour.",
+    "dek": "Three open-data civic tools for Toronto built with multi-agent workflows—mapping missing pedestrian links, surfacing patterns in City Council voting records, and screening school-zone intersections for Vision Zero.",
     "body": [
-      "Grounded in two 2018 urban-planning papers on walkability detour factors and pedestrian crossing barriers, a group of Gemini Helium agents orchestrated by Neon built a citywide pedestrian graph from more than a dozen City of Toronto open datasets—stitching together 64,714 walkable intersections, 96,847 paths and sidewalks, 552,562 building footprints, and every TTC stop, school, and park.",
-      "To avoid ghost gaps omitted from official municipal maps, the agents cross-checked 150 initial candidates against OpenStreetMap, cutting 54 false alarms (such as an existing tunnel at Monarch Park) and excluding dead-end alleys backing onto private yards.",
-      "Ninety-six verified gaps survived across Toronto’s 158 neighbourhoods, collectively reaching more than 381,000 residents—including 30 quick wins under 50 metres with no rail or water to cross. The worst detour sits beside Highway 401 (30 metres straight across, 3.8 kilometres around), while a single 25-metre link between Emerson Ave and Primrose Ave would pull 7 more TTC stops and 5 parks inside a 10-minute walk."
+      "A series of applied AI explorations built directly on the City of Toronto Open Data Portal and OpenStreetMap—testing how agent teams can turn raw municipal datasets into interactive, verifiable public-interest tools."
+    ],
+    "sections": [
+      {
+        "heading": "The Missing 50 Metres",
+        "body": [
+          "Grounded in two 2018 urban-planning papers on walkability detour factors and pedestrian crossing barriers, a group of Gemini Helium agents orchestrated by Neon built a citywide pedestrian graph from more than a dozen City of Toronto open datasets—stitching together 64,714 walkable intersections, 96,847 paths and sidewalks, 552,562 building footprints, and every TTC stop, school, and park.",
+          "Cross-checking 150 initial candidates against OpenStreetMap cut 54 false alarms (such as an existing tunnel at Monarch Park) and excluded dead-end alleys backing onto private yards. Ninety-six verified gaps survived across Toronto’s 158 neighbourhoods, collectively reaching more than 381,000 residents—including 30 quick wins under 50 metres with no rail or water to cross."
+        ],
+        "links": [
+          {
+            "label": "Open The Missing 50 Metres",
+            "url": "https://mwjoffe.github.io/missing-50m/"
+          },
+          {
+            "label": "View post on X",
+            "url": "https://x.com/mwjoffe/status/2134348302170616318"
+          }
+        ]
+      },
+      {
+        "heading": "Open Council",
+        "body": [
+          "A statistical pattern-discovery and visualization engine layered on top of City of Toronto Council roll-call votes, the Lobbyist Registry, development applications, and 25-ward GeoJSON boundaries.",
+          "Enter any Toronto postal code and civic issue to inspect contested-vote Mayor alignment, pairwise voting blocs, lone dissents and close-margin votes, 30-day pre-vote lobbying windows, a 25-ward alignment choropleth, 2D Classical MDS voting landscape, and a 26×26 coalition heatmap—backed by a citation-locked record library."
+        ],
+        "links": [
+          {
+            "label": "Open Council",
+            "url": "https://mwjoffe.github.io/open-council/"
+          }
+        ]
+      },
+      {
+        "heading": "Toronto Twin Finder",
+        "body": [
+          "A Pre-KSI Vision Zero screening tool that identifies Toronto school-zone intersections with zero fatalities yet that mirror the exact speed, geometry, school proximity, and exposure DNA of historical fatal crash sites.",
+          "Built on live City of Toronto Open Data datasets and validated with a 2006–2018 to 2019–2026 historical holdout backtest, paired with a full methodology paper."
+        ],
+        "links": [
+          {
+            "label": "Open Toronto Twin Finder",
+            "url": "https://mwjoffe.github.io/toronto-twin-finder/"
+          },
+          {
+            "label": "Methodology Paper",
+            "url": "https://mwjoffe.github.io/toronto-twin-finder/paper/"
+          }
+        ]
+      }
     ],
     "cover": {
       "src": "media/explorations/toronto-missing-links/cover.jpg",
@@ -19,13 +66,19 @@
       "src": "media/explorations/toronto-missing-links/demo.mp4",
       "poster": "media/explorations/toronto-missing-links/cover.jpg"
     },
-    "media": [],
-    "links": [
+    "media": [
       {
-        "label": "View post on X",
-        "url": "https://x.com/mwjoffe/status/2134348302170616318"
+        "src": "media/explorations/toronto-missing-links/missing-50m-map.png",
+        "alt": "The Missing 50 Metres pure-SVG interactive map showing Rank 01 Perth Ave Connector",
+        "caption": "The Missing 50 Metres — pure-SVG interactive map ranking 96 verified pedestrian gaps across Toronto."
+      },
+      {
+        "src": "media/explorations/toronto-missing-links/open-council-choropleth.png",
+        "alt": "Open Council 25-ward Toronto contested-vote alignment choropleth map",
+        "caption": "Open Council — 25-ward contested-vote alignment choropleth built on City of Toronto Open Data."
       }
-    ]
+    ],
+    "links": []
   },
   {
     "slug": "sound-from-pixels",

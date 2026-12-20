@@ -175,7 +175,8 @@ def entry_sections(sections: list[dict]) -> str:
     blocks = []
     for sec in sections:
         heading = f'<h2 class="entry-subhead">{e(sec["heading"])}</h2>' if sec.get("heading") else ""
-        blocks.append(f'<section class="entry-section">{heading}{paragraphs(sec.get("body", []))}</section>')
+        links = external_links(sec.get("links", []))
+        blocks.append(f'<section class="entry-section">{heading}{paragraphs(sec.get("body", []))}{links}</section>')
     return "".join(blocks)
 
 
