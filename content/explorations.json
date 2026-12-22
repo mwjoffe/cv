@@ -12,7 +12,7 @@
     ],
     "sections": [
       {
-        "heading": "Toronto in Clay (What Can Be Built)",
+        "heading": "What Can Be Built",
         "body": [
           "An interactive 3D architectural clay model of Toronto grounded in City of Toronto Open Data—spanning 459,445 2026 building footprints, 158 neighbourhoods, parks and ravines, Zoning By-law 569-2013, and 120 Major Transit Station Area (MTSA) walksheds.",
           "Search any address, transit station, or neighbourhood and click any parcel to compare in-force zoning (By-law 569-2013) against draft transit-area rules, toggle the permitted 3D building envelope, and scrub the sun slider to inspect shadow impact across the day."
@@ -31,7 +31,7 @@
           {
             "type": "video",
             "src": "media/explorations/toronto-missing-links/what-can-be-built.mp4",
-            "caption": "Toronto in Clay — interactive 3D map of 459,445 buildings, 158 neighbourhoods, parks, ravines, and permitted zoning envelopes."
+            "caption": "What Can Be Built — interactive 3D map of 459,445 buildings, 158 neighbourhoods, parks, ravines, and permitted zoning envelopes."
           }
         ]
       },
