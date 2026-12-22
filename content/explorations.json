@@ -5,11 +5,28 @@
     "year": "2026",
     "medium": "Multi-agent urban & civic data tools",
     "featured_in": "",
-    "dek": "Three open-data civic tools for Toronto built with multi-agent workflows—mapping missing pedestrian links, surfacing patterns in City Council voting records, and screening school-zone intersections for Vision Zero.",
+    "dek": "Four open-data civic tools for Toronto built with multi-agent workflows—exploring 3D zoning rules across 459,000 buildings, mapping missing pedestrian links, surfacing patterns in City Council voting records, and screening school-zone intersections for Vision Zero.",
     "body": [
       "A series of applied AI explorations built directly on the City of Toronto Open Data Portal and OpenStreetMap—testing how agent teams can turn raw municipal datasets into interactive, verifiable public-interest tools."
     ],
     "sections": [
+      {
+        "heading": "Toronto in Clay (What Can Be Built)",
+        "body": [
+          "An interactive 3D architectural clay model of Toronto grounded in City of Toronto Open Data—spanning 459,445 2026 building footprints, 158 neighbourhoods, parks and ravines, Zoning By-law 569-2013, and 120 Major Transit Station Area (MTSA) walksheds.",
+          "Search any address, transit station, or neighbourhood and click any parcel to compare in-force zoning (By-law 569-2013) against draft transit-area rules, toggle the permitted 3D building envelope, and scrub the sun slider to inspect shadow impact across the day."
+        ],
+        "links": [
+          {
+            "label": "View post on X",
+            "url": "https://x.com/mwjoffe/status/2135476867268518239"
+          },
+          {
+            "label": "GitHub",
+            "url": "https://github.com/mwjoffe/what-can-be-built"
+          }
+        ]
+      },
       {
         "heading": "The Missing 50 Metres",
         "body": [
@@ -79,6 +96,11 @@
       "poster": "media/explorations/toronto-missing-links/cover.jpg"
     },
     "media": [
+      {
+        "type": "video",
+        "src": "media/explorations/toronto-missing-links/what-can-be-built.mp4",
+        "caption": "Toronto in Clay — interactive 3D map of 459,445 buildings, 158 neighbourhoods, parks, ravines, and permitted zoning envelopes."
+      },
       {
         "src": "media/explorations/toronto-missing-links/missing-50m-map.png",
         "alt": "The Missing 50 Metres pure-SVG interactive map showing Rank 01 Perth Ave Connector",
