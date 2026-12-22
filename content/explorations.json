@@ -5,6 +5,7 @@
     "year": "2026",
     "medium": "Multi-agent urban & civic data tools",
     "featured_in": "",
+    "hide_cover": true,
     "dek": "Four open-data civic tools for Toronto built with multi-agent workflows—exploring 3D zoning rules across 459,000 buildings, mapping missing pedestrian links, surfacing patterns in City Council voting records, and screening school-zone intersections for Vision Zero.",
     "body": [
       "A series of applied AI explorations built directly on the City of Toronto Open Data Portal and OpenStreetMap—testing how agent teams can turn raw municipal datasets into interactive, verifiable public-interest tools."
@@ -24,6 +25,13 @@
           {
             "label": "GitHub",
             "url": "https://github.com/mwjoffe/what-can-be-built"
+          }
+        ],
+        "media": [
+          {
+            "type": "video",
+            "src": "media/explorations/toronto-missing-links/what-can-be-built.mp4",
+            "caption": "Toronto in Clay — interactive 3D map of 459,445 buildings, 158 neighbourhoods, parks, ravines, and permitted zoning envelopes."
           }
         ]
       },
@@ -46,6 +54,19 @@
             "label": "View post on X",
             "url": "https://x.com/mwjoffe/status/2134348302170616318"
           }
+        ],
+        "media": [
+          {
+            "type": "video",
+            "src": "media/explorations/toronto-missing-links/demo.mp4",
+            "poster": "media/explorations/toronto-missing-links/cover.jpg",
+            "caption": "Overview of the 96 verified pedestrian gaps across Toronto’s 158 neighbourhoods."
+          },
+          {
+            "src": "media/explorations/toronto-missing-links/missing-50m-map.png",
+            "alt": "The Missing 50 Metres pure-SVG interactive map showing Rank 01 Perth Ave Connector",
+            "caption": "Pure-SVG interactive map ranking 96 verified pedestrian gaps across Toronto."
+          }
         ]
       },
       {
@@ -62,6 +83,13 @@
           {
             "label": "GitHub",
             "url": "https://github.com/mwjoffe/open-council"
+          }
+        ],
+        "media": [
+          {
+            "src": "media/explorations/toronto-missing-links/open-council-choropleth.png",
+            "alt": "Open Council 25-ward Toronto contested-vote alignment choropleth map",
+            "caption": "25-ward contested-vote alignment choropleth built on City of Toronto Open Data."
           }
         ]
       },
@@ -84,6 +112,13 @@
             "label": "GitHub",
             "url": "https://github.com/mwjoffe/toronto-twin-finder"
           }
+        ],
+        "media": [
+          {
+            "src": "media/explorations/toronto-missing-links/twin-finder-intersection.jpg",
+            "alt": "Vision Zero protected intersection redesign concept at Bloor and Spadina in Toronto",
+            "caption": "Vision Zero intersection redesign concept paired with Pre-KSI near-twin screening."
+          }
         ]
       }
     ],
@@ -91,27 +126,7 @@
       "src": "media/explorations/toronto-missing-links/cover.jpg",
       "alt": "Aerial map of Emerson Ave and Primrose Ave in Toronto showing two points 25 metres apart across the rail tracks"
     },
-    "video": {
-      "src": "media/explorations/toronto-missing-links/demo.mp4",
-      "poster": "media/explorations/toronto-missing-links/cover.jpg"
-    },
-    "media": [
-      {
-        "type": "video",
-        "src": "media/explorations/toronto-missing-links/what-can-be-built.mp4",
-        "caption": "Toronto in Clay — interactive 3D map of 459,445 buildings, 158 neighbourhoods, parks, ravines, and permitted zoning envelopes."
-      },
-      {
-        "src": "media/explorations/toronto-missing-links/missing-50m-map.png",
-        "alt": "The Missing 50 Metres pure-SVG interactive map showing Rank 01 Perth Ave Connector",
-        "caption": "The Missing 50 Metres — pure-SVG interactive map ranking 96 verified pedestrian gaps across Toronto."
-      },
-      {
-        "src": "media/explorations/toronto-missing-links/open-council-choropleth.png",
-        "alt": "Open Council 25-ward Toronto contested-vote alignment choropleth map",
-        "caption": "Open Council — 25-ward contested-vote alignment choropleth built on City of Toronto Open Data."
-      }
-    ],
+    "media": [],
     "links": []
   },
   {

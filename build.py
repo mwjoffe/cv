@@ -148,12 +148,17 @@ def media_frame(root: str, media: dict | None, slot_label: str, *, autoplay: boo
         )
     src = e(f"{root}assets/{asset(media['src'])}")
     if media.get("type") == "video":
+        poster_attr = (
+            f' poster="{e(f"{root}assets/{asset(media["poster"])}")}"'
+            if media.get("poster")
+            else ""
+        )
         attrs = (
             'autoplay muted loop playsinline preload="metadata"'
             if autoplay
-            else 'controls playsinline muted loop preload="metadata"'
+            else 'controls playsinline preload="metadata"'
         )
-        return f'<video class="media-el" src="{src}" {attrs}></video>'
+        return f'<video class="media-el" src="{src}"{poster_attr} {attrs}></video>'
     return (
         f'<img class="media-el" src="{src}" alt="{e(media.get("alt", ""))}" '
         f'loading="lazy" decoding="async">'
@@ -169,14 +174,18 @@ def figure(root: str, media: dict) -> str:
     return f'<figure class="gallery-item">{el}{cap}</figure>'
 
 
-def entry_sections(sections: list[dict]) -> str:
+def entry_sections(sections: list[dict], root: str = "../../") -> str:
     if not sections:
         return ""
     blocks = []
     for sec in sections:
         heading = f'<h2 class="entry-subhead">{e(sec["heading"])}</h2>' if sec.get("heading") else ""
         links = external_links(sec.get("links", []))
-        blocks.append(f'<section class="entry-section">{heading}{paragraphs(sec.get("body", []))}{links}</section>')
+        sec_media = "".join(figure(root, m) for m in sec.get("media", []))
+        sec_media_html = f'<div class="section-media">{sec_media}</div>' if sec_media else ""
+        blocks.append(
+            f'<section class="entry-section">{heading}{paragraphs(sec.get("body", []))}{links}{sec_media_html}</section>'
+        )
     return "".join(blocks)
 
 
@@ -603,12 +612,16 @@ def entry_page(
 ) -> None:
     root = "../../"
     slot_label = f"{i + 1:02d} / {len(items):02d} — Add image or MP4 in content/{kind}.json"
-    if item.get("embed") and item["embed"].get("youtube"):
-        cover_html = youtube_embed(item["embed"])
-    elif item.get("video") and item["video"].get("src"):
-        cover_html = video_player(root, item["video"])
+    if item.get("hide_cover"):
+        cover_block = ""
     else:
-        cover_html = media_frame(root, item.get("cover"), slot_label, autoplay=False)
+        if item.get("embed") and item["embed"].get("youtube"):
+            cover_html = youtube_embed(item["embed"])
+        elif item.get("video") and item["video"].get("src"):
+            cover_html = video_player(root, item["video"])
+        else:
+            cover_html = media_frame(root, item.get("cover"), slot_label, autoplay=False)
+        cover_block = f'<div class="entry-cover">{cover_html}</div>'
     meta_html = "".join(
         f"<div class='meta-pair'><dt>{e(k)}</dt><dd>{e(v)}</dd></div>"
         for k, v in meta
@@ -639,11 +652,11 @@ def entry_page(
 
   <dl class="meta-bar">{meta_html}</dl>
 
-  <div class="entry-cover">{cover_html}</div>
+  {cover_block}
 
   <div class="entry-body">
     {paragraphs(item.get('body', []))}
-    {entry_sections(item.get('sections', []))}
+    {entry_sections(item.get('sections', []), root)}
     {external_links(item.get('links', []))}
   </div>
 
