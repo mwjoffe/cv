@@ -6,11 +6,36 @@
     "medium": "Multi-agent urban & civic data tools",
     "featured_in": "",
     "hide_cover": true,
-    "dek": "Four open-data civic tools for Toronto built with multi-agent workflows—exploring 3D zoning rules across 459,000 buildings, mapping missing pedestrian links, surfacing patterns in City Council voting records, and screening school-zone intersections for Vision Zero.",
+    "dek": "Five open-data civic tools for Toronto built with multi-agent workflows—scoring live traffic cameras in 3D, exploring zoning rules across 459,000 buildings, mapping missing pedestrian links, surfacing patterns in City Council voting records, and screening school-zone intersections for Vision Zero.",
     "body": [
       "A series of applied AI explorations built directly on the City of Toronto Open Data Portal and OpenStreetMap—testing how agent teams can turn raw municipal datasets into interactive, verifiable public-interest tools."
     ],
     "sections": [
+      {
+        "heading": "Toronto Traffic Pulse",
+        "body": [
+          "An interactive 3D traffic pulse rendered over 459,000 extruded Toronto buildings that uses Gemini Decision 2 and public City of Toronto traffic camera feeds to score congestion, intersection box-blocking, construction or lane closures, transit visibility, weather, and image usability across 336 intersections in a single pass.",
+          "With no custom vision model and zero output tokens, a full 336-camera citywide sweep completes in ~36 seconds for roughly five cents (~$0.05)."
+        ],
+        "links": [
+          {
+            "label": "View post on X",
+            "url": "https://x.com/mwjoffe/status/2135767819669172635"
+          },
+          {
+            "label": "GitHub",
+            "url": "https://github.com/mwjoffe/toronto-traffic-pulse"
+          }
+        ],
+        "media": [
+          {
+            "type": "video",
+            "src": "media/explorations/toronto-missing-links/traffic-pulse.mp4",
+            "poster": "media/explorations/toronto-missing-links/traffic-pulse-poster.jpg",
+            "caption": "Toronto Traffic Pulse — 336 live traffic cameras scored by Gemini Decision 2 over 459,000 3D buildings for ~$0.05 per sweep."
+          }
+        ]
+      },
       {
         "heading": "What Can Be Built",
         "body": [
